@@ -1,0 +1,6 @@
+{
+  "name": "Priority Desk",
+  "description": "AI customer service inbox that reads support emails, ranks them by priority, and suggests replies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

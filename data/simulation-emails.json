@@ -1,0 +1,44 @@
+[
+  {
+    "fromName": "Hendra",
+    "fromEmail": "hendra@fintech.id",
+    "subject": "URGENT: Security alert — unknown API key created on our workspace",
+    "body": "We just noticed an unrecognized API token generated on our production workspace 5 minutes ago from an unfamiliar IP. Please lock the account immediately and investigate this security breach."
+  },
+  {
+    "fromName": "Maya",
+    "fromEmail": "maya@studio.co",
+    "subject": "Payment gateway outage on checkout page (Error 503)",
+    "body": "Every customer clicking Pay Now on our checkout page is hitting Error 503 since 10:15 AM. Our entire storefront is down—need urgent engineering help."
+  },
+  {
+    "fromName": "Dimas",
+    "fromEmail": "dimas@gmail.com",
+    "subject": "Refund request for cancelled order ORD-56019",
+    "body": "Hi support, I cancelled order ORD-56019 three days ago before shipment, but the refund hasn't appeared on my credit card yet. Can you check the status?"
+  },
+  {
+    "fromName": "Putri",
+    "fromEmail": "putri@craftshop.id",
+    "subject": "Cannot log in after enabling two-factor authentication",
+    "body": "Hello, I set up 2FA on my account this morning and now the verification code keeps saying invalid, so I can't log in to manage today's orders."
+  },
+  {
+    "fromName": "Arif",
+    "fromEmail": "arif@gmail.com",
+    "subject": "How do I add a second team member to billing?",
+    "body": "Hi there, could you guide me on how to invite our finance manager so she also receives monthly PDF receipts automatically?"
+  },
+  {
+    "fromName": "Nadia",
+    "fromEmail": "nadia@greenleaf.co",
+    "subject": "Feature idea: Dark mode & weekly summary digest",
+    "body": "Love using your platform every day! Just a friendly feature suggestion—it would be awesome to have a weekly summary email for store owners."
+  },
+  {
+    "fromName": "Tokopedia",
+    "fromEmail": "promo@tokopedia.com",
+    "subject": "Weekend Cashback Promo up to Rp 500.000",
+    "body": "Shop your favorite electronics this weekend and claim exclusive cashback vouchers. Automated promotional message — do not reply."
+  }
+]

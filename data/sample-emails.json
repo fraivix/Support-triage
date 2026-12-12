@@ -1,0 +1,82 @@
+[
+  {
+    "id": "email-1",
+    "fromName": "Rina",
+    "fromEmail": "rina@gmail.com",
+    "subject": "URGENT charged twice for order INV-88213, please refund now",
+    "body": "Hi Support,\n\nI just checked my bank statement and noticed I was charged twice ($149.00 x 2) for order INV-88213 ten minutes ago! Please refund the duplicate charge immediately.\n\nThanks,\nRina",
+    "receivedAt": "09:12 AM"
+  },
+  {
+    "id": "email-2",
+    "fromName": "Budi",
+    "fromEmail": "budi@tokomaju.co.id",
+    "subject": "Our store dashboard shows error 500 since 9am, losing sales",
+    "body": "Hello team,\n\nOur merchant store dashboard has been returning HTTP Error 500 across checkout and inventory since 9:00 AM today. Customers cannot complete orders and we are actively losing sales. Please escalate this outage immediately.\n\nRegards,\nBudi\nToko Maju",
+    "receivedAt": "09:18 AM"
+  },
+  {
+    "id": "email-3",
+    "fromName": "Joko",
+    "fromEmail": "joko@lawfirm.id",
+    "subject": "Refund unauthorized charges in 3 days or we take legal action",
+    "body": "To Billing & Compliance,\n\nThree unauthorized subscription charges appeared on our corporate card this week. Unless a full refund and written confirmation are issued within 3 business days, our firm will initiate formal legal action and file a chargeback dispute.\n\nJoko Pratama\nManaging Partner",
+    "receivedAt": "09:24 AM"
+  },
+  {
+    "id": "email-4",
+    "fromName": "Sari",
+    "fromEmail": "sari@yahoo.com",
+    "subject": "Order ORD-55102 not received after 10 days",
+    "body": "Hi,\n\nI placed order ORD-55102 ten days ago and the tracking status hasn't updated since Monday. Could you check where my package is or arrange a replacement/refund?\n\nBest,\nSari",
+    "receivedAt": "09:31 AM"
+  },
+  {
+    "id": "email-5",
+    "fromName": "Andi",
+    "fromEmail": "andi@outlook.com",
+    "subject": "Can't log in, password reset email never arrives",
+    "body": "Hello,\n\nI am locked out of my account and cannot log in. I tried clicking Forgot Password three times over the past hour, and the reset email never arrives in my inbox or spam folder.\n\nThanks,\nAndi",
+    "receivedAt": "09:40 AM"
+  },
+  {
+    "id": "email-6",
+    "fromName": "Kevin",
+    "fromEmail": "kevin@gmail.com",
+    "subject": "How do I export invoices to Excel?",
+    "body": "Hi there,\n\nQuick question — where can I find the option to export our monthly billing invoices to an Excel (.xlsx) or CSV spreadsheet for accounting?\n\nThanks,\nKevin",
+    "receivedAt": "09:47 AM"
+  },
+  {
+    "id": "email-7",
+    "fromName": "Lina",
+    "fromEmail": "lina@bakery.id",
+    "subject": "Please change delivery address for ORD-55340",
+    "body": "Hello support,\n\nBefore order ORD-55340 ships tomorrow, could you please update the delivery street address to Jl. Kemang Raya No. 45, Jakarta Selatan?\n\nThank you!\nLina",
+    "receivedAt": "09:53 AM"
+  },
+  {
+    "id": "email-8",
+    "fromName": "Dewi",
+    "fromEmail": "dewi@gmail.com",
+    "subject": "Thank you, your agent solved my issue fast!",
+    "body": "Hi team,\n\nJust wanted to send a quick thank-you note! Your support agent resolved my account question in under five minutes yesterday. Great service!\n\nWarmly,\nDewi",
+    "receivedAt": "10:05 AM"
+  },
+  {
+    "id": "email-9",
+    "fromName": "Shopee",
+    "fromEmail": "no-reply@shopee.co.id",
+    "subject": "Flash Sale 12.12 up to 90% off",
+    "body": "Don't miss Shopee 12.12 Birthday Flash Sale! Enjoy vouchers up to 90% off, free shipping, and hourly flash deals today only. Open the app to claim now.",
+    "receivedAt": "10:11 AM"
+  },
+  {
+    "id": "email-10",
+    "fromName": "Medium",
+    "fromEmail": "noreply@medium.com",
+    "subject": "Top stories for you today",
+    "body": "Medium Daily Digest: 5 architecture lessons from scaling high-throughput teams, plus 4 recommended essays curated for your reading list.",
+    "receivedAt": "10:19 AM"
+  }
+]
